@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Å½Â¬ UGC com agente ê¢â¬â vêÂ­deo promocional feito por um agente de IA
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -59,6 +59,6 @@ Lipsync esquecido na 1êÂª versêÂ£o, CLI do Kling sem êÂ¡udio, env
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
