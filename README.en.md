@@ -1,6 +1,6 @@
 # 🎬 UGC with an agent — a promo video made by an AI agent
 
-[![UGC video with an agent](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![UGC video with an agent](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ugc-agente/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ This project tells how an AI agent (Claude Code) produced a 15-second promo vide
 
 ## 📖 User guide
 
-Full guide (idea, tips, problems and step by step): **https://linnoff88-dev.github.io/arckhe-/guia/en/**
+Full guide (idea, tips, problems and step by step): **https://linnoff88-dev.github.io/arckhe-ugc-agente/guia/en/**
 
 ## The main tip
 
@@ -44,7 +44,7 @@ guia/                        guide page (PT, EN, ES)
 
 ## Problems that came up
 
-Lipsync forgotten in the 1st version, Kling CLI without audio, a "no confirmation" submission that had gone through, downloading old jobs, watermark, rejected audio format (403), empty mp3, narration too long, empty frame 0, low-contrast text and an out-of-order contact sheet. The fix for each one is in the [guide](https://linnoff88-dev.github.io/arckhe-/guia/en/#problemas).
+Lipsync forgotten in the 1st version, Kling CLI without audio, a "no confirmation" submission that had gone through, downloading old jobs, watermark, rejected audio format (403), empty mp3, narration too long, empty frame 0, low-contrast text and an out-of-order contact sheet. The fix for each one is in the [guide](https://linnoff88-dev.github.io/arckhe-ugc-agente/guia/en/#problemas).
 
 ---
 
