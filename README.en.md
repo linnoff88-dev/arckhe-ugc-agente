@@ -48,4 +48,4 @@ Lipsync forgotten in the 1st version, Kling CLI without audio, a "no confirmatio
 
 ---
 
-[ARCKHÉ AI](https://ARCKHÉ AI) · open and free content
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · open and free content

@@ -48,4 +48,4 @@ Lipsync olvidado en la 1.ª versión, CLI de Kling sin audio, envío "sin confir
 
 ---
 
-[ARCKHÉ AI](https://ARCKHÉ AI) · contenido abierto y gratuito
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) · contenido abierto y gratuito
