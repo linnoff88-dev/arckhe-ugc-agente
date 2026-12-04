@@ -1,6 +1,6 @@
 # 🎬 UGC con agente — video promocional hecho por un agente de IA
 
-[![Video UGC con agente](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ugc-agente/guia/es/)
+[![Video UGC con agente](https://linnoff88-dev.github.io/arckhe-ugc-agente/guia/)](https://linnoff88-dev.github.io/arckhe-ugc-agente/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -28,7 +28,7 @@ Guía completa (idea, consejos, problemas y paso a paso): **https://linnoff88-de
 | Textos | `scripts/overlay.py` (Pillow) | 450 cuadros PNG sincronizados con la voz |
 | Lipsync | sitio de Kling + `scripts/kling_lipsync_*.mjs` | escenas 1 y 3 con la boca sincronizada |
 | Montaje | `scripts/montar.sh` (ffmpeg) | 15,000 s, sin marca de agua, −14 LUFS |
-| Publicación | [yt-pubx](https://github.com/linnoff88-dev/yt-pubx) | [Short en YouTube](https://www.youtube.com/watch?v=XOyI6dT6ioQ) |
+| Publicación | [yt-pubx](https://github.com/linnoff88-dev/arckhe-yt-pubx) | [Short en YouTube](https://www.youtube.com/watch?v=XOyI6dT6ioQ) |
 
 ## Archivos
 

@@ -28,7 +28,7 @@ Guia completo (ideia, dicas, problemas e passo a passo): **https://linnoff88-dev
 | Textos | `scripts/overlay.py` (Pillow) | 450 quadros PNG sincronizados com a fala |
 | Lipsync | site do Kling + `scripts/kling_lipsync_*.mjs` | cenas 1 e 3 com a boca sincronizada |
 | Montagem | `scripts/montar.sh` (ffmpeg) | 15,000 s, sem marca d'água, −14 LUFS |
-| Publicação | [yt-pubx](https://github.com/linnoff88-dev/yt-pubx) | [Short no YouTube](https://www.youtube.com/watch?v=XOyI6dT6ioQ) |
+| Publicação | [yt-pubx](https://github.com/linnoff88-dev/arckhe-yt-pubx) | [Short no YouTube](https://www.youtube.com/watch?v=XOyI6dT6ioQ) |
 
 ## Arquivos
 
