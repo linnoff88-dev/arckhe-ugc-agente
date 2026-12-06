@@ -44,8 +44,8 @@ guia/                        página do guia (PT, EN, ES)
 
 ## Problemas que apareceram
 
-Lipsync esquecido na 1ª versão, CLI do Kling sem áudio, envio "sem confirmação" que tinha entrado, download de trabalhos antigos, marca d'água, formato de áudio recusado (403), mp3 vazio, narração longa, quadro 0 vazio, texto sem contraste e folha de quadros fora de ordem. A correção de cada um está no [guia](https://linnoff88-dev.github.io/arckhe-ugc-agente/guia/#problemas).
+Lipsync esquecido na 1ª versão, CLI do Kling sem áudio, envio "sem confirmação" que tinha entrado, download de trabalhos antigos, marca d'água, formato de áudio recusado (403), mp3 vazio, narração longa, quadro 0 vazio, texto sem contraste e folha de quadros fora de ordem. A correção de cada um está no [guia](https://linnoff88-dev.github.io/arckhe-ugc-agente/guia/#problemas/).
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ugc-agente) · conteúdo aberto e gratuito
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ugc-agente/) · conteúdo aberto e gratuito

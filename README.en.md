@@ -44,7 +44,7 @@ guia/                        guide page (PT, EN, ES)
 
 ## Problems that came up
 
-Lipsync forgotten in the 1st version, Kling CLI without audio, a "no confirmation" submission that had gone through, downloading old jobs, watermark, rejected audio format (403), empty mp3, narration too long, empty frame 0, low-contrast text and an out-of-order contact sheet. The fix for each one is in the [guide](https://linnoff88-dev.github.io/arckhe-ugc-agente/guia/en/#problemas).
+Lipsync forgotten in the 1st version, Kling CLI without audio, a "no confirmation" submission that had gone through, downloading old jobs, watermark, rejected audio format (403), empty mp3, narration too long, empty frame 0, low-contrast text and an out-of-order contact sheet. The fix for each one is in the [guide](https://linnoff88-dev.github.io/arckhe-ugc-agente/guia/en/#problemas/).
 
 ---
 
