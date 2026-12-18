@@ -48,4 +48,4 @@ Lipsync esquecido na 1ª versão, CLI do Kling sem áudio, envio "sem confirmaç
 
 ---
 
-[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ugc-agente/) · conteúdo aberto e gratuito
+[ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ugc-agente/guia/) · conteúdo aberto e gratuito
